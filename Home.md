@@ -12,16 +12,25 @@ Include the following as applicable after you enter a title (using Ideas DB cont
 Title
 
 Comment 1: 
+
 Link to Av4SF (paste manually from browser or live link in GoogleDoc
+
 Points
+
 (Title from Av4SF if on clipboard from GoogleDoc)
+
 Status
+
 Description
+
 no. comments / name of poster / date posted
+
 Customer who made suggestion
+
 Customer impact
 
 Comment 2:
+
 Copy/paste ALL comments under the original issue.
 
 Include any images at your discretion; may be easiest to just view via link to salesforce, for those who have access.
