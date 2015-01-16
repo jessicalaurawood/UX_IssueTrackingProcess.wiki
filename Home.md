@@ -10,7 +10,7 @@ For every new unit of feedback, create a GitHub issue under the appropriate repo
 Include the following as applicable after you enter a title (using Ideas DB content as an example).
 
 Title
---
+
 Comment 1: 
 Link to Av4SF (paste manually from browser or live link in GoogleDoc
 ## Points
@@ -20,7 +20,7 @@ Description
 # comments / name of poster / date posted
 Customer who made suggestion
 Customer impact
---
+
 Comment 2:
 Copy/paste ALL comments under the original issue.
 
