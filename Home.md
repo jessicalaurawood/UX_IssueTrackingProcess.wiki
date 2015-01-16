@@ -3,10 +3,11 @@
 Daily process: 
 
 Keep master files in GoogleDocs (such as): 
-Av4SF – UI updates Q1 2015 – https://docs.google.com/document/d/1nrUivPFHy0oKDrIiEHMhlm3p5GFJZj6ZalW3hsOTuBE/edit?usp=sharing (a complete archive of Av tagged issues since launch, now a closed doc)
-2015 Q1 Usability Issues – https://docs.google.com/document/d/1RKzZlZZd_J6RhvqyRzahQla7MqRicXYHvlHjtA6odQ0/edit?usp=sharing (from all sources, living doc during Q1)
+* Av4SF – UI updates Q1 2015 – https://docs.google.com/document/d/1nrUivPFHy0oKDrIiEHMhlm3p5GFJZj6ZalW3hsOTuBE/edit?usp=sharing (a complete archive of Av tagged issues since launch, now a closed doc)
+* 2015 Q1 Usability Issues – https://docs.google.com/document/d/1RKzZlZZd_J6RhvqyRzahQla7MqRicXYHvlHjtA6odQ0/edit?usp=sharing (from all sources, living doc during Q1)
 
 For every new unit of feedback, create a GitHub issue under the appropriate repository daily. 
+
 Include the following as applicable after you enter a title (using Ideas DB content as an example).
 
 TITLE
