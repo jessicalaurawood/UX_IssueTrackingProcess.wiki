@@ -13,24 +13,24 @@ TITLE
 
 Comment 1: 
 
-Link to Av4SF (paste manually from browser or live link in GoogleDoc
+LINK to Av4SF (paste manually from browser or live link in GoogleDoc
 
-Points
+POINTS
 
 (Title from Av4SF if on clipboard from GoogleDoc)
 
-Status
+STATUS
 
-Description
+DESCRIPTION
 
 no. comments / name of poster / date posted
 
-Customer who made suggestion
+CUSTOMER who made suggestion
 
-Customer impact
+CUSTOMER IMPACT
 
 Comment 2:
 
-Copy/paste ALL comments under the original issue.
+Copy/paste ALL COMMENTS under the original issue.
 
 Include any images at your discretion; may be easiest to just view via link to salesforce, for those who have access.
