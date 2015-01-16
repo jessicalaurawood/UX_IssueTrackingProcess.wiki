@@ -9,7 +9,7 @@ Av4SF – UI updates Q1 2015 – https://docs.google.com/document/d/1nrUivPFHy0o
 For every new unit of feedback, create a GitHub issue under the appropriate repository daily. 
 Include the following as applicable after you enter a title (using Ideas DB content as an example).
 
-TITLE
+Title
 --
 Comment 1: 
 Link to Av4SF (paste manually from browser or live link in GoogleDoc
