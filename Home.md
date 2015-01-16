@@ -13,11 +13,11 @@ Title
 
 Comment 1: 
 Link to Av4SF (paste manually from browser or live link in GoogleDoc
-## Points
+Points
 (Title from Av4SF if on clipboard from GoogleDoc)
 Status
 Description
-# comments / name of poster / date posted
+no. comments / name of poster / date posted
 Customer who made suggestion
 Customer impact
 
