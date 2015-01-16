@@ -17,7 +17,7 @@ LINK to Av4SF (paste manually from browser or live link in GoogleDoc
 
 POINTS
 
-(Title from Av4SF if on clipboard from GoogleDoc)
+optional: (repeat Title from Av4SF if on clipboard from GoogleDoc)
 
 STATUS
 
