@@ -3,7 +3,7 @@
 Daily process: 
 
 Keep master files in GoogleDocs (such as): 
-* Ideas DB Top All-Time/AVENTION 20150113 – https://docs.google.com/document/d/1nrUivPFHy0oKDrIiEHMhlm3p5GFJZj6ZalW3hsOTuBE/edit?usp=sharing (a complete archive of Av tagged issues since launch, now a closed doc)
+* IdeasDB Top All-Time/AVENTION, closed 20150113 – https://docs.google.com/document/d/1nrUivPFHy0oKDrIiEHMhlm3p5GFJZj6ZalW3hsOTuBE/edit?usp=sharing (a complete archive of Av tagged issues since launch, now a closed doc)
 * 2015 Q1 Usability Issues – https://docs.google.com/document/d/1RKzZlZZd_J6RhvqyRzahQla7MqRicXYHvlHjtA6odQ0/edit?usp=sharing (from all sources, living doc during Q1)
 
 For every new unit of feedback, create a GitHub issue under the appropriate repository daily. 
