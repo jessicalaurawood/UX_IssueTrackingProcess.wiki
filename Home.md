@@ -12,7 +12,7 @@ TITLE
 
 Comment 1: 
 
-* LINK to Av4SF (paste manually from browser or live link in GoogleDoc
+* SOURCE [LINK to Av4SF (paste manually from browser or live link in GoogleDoc)]
 
 * POINTS
 
