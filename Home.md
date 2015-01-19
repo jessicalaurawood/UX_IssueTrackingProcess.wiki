@@ -10,23 +10,31 @@ For every new unit of feedback, create a GitHub issue under the appropriate repo
 
 TITLE
 
+--
+
 Comment 1: 
 
 * SOURCE [LINK to Av4SF (paste manually from browser)]
 
 * POINTS (copied from Av4SF if applicable, to capture freshest votes)
 
-* Copy/paste if applicable
-(grab Title from Av4SF if applicable)
-STATUS (force onto own line if pasted from Av4SF)
-DESCRIPTION
-no. comments / name of poster / date posted
+* Copy/paste if applicable, Title from Av4SF
+
+* STATUS (force onto own line if pasted from Av4SF)
+
+* DESCRIPTION
+
+* no. comments / name of poster / date posted
+
+--
 
 * CUSTOMER who made suggestion
-CUSTOMER IMPACT
 
-* MERGED IDEAS (if any)*
-*each with Av4SF link copied from browser and all related comments pasted below each one. 
+* CUSTOMER IMPACT
+
+* MERGED IDEAS (if any), each with Av4SF link copied from browser and all related comments pasted below each one. 
+
+--
 
 Comment 2:
 
