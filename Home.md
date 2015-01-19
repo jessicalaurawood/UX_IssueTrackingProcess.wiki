@@ -9,6 +9,7 @@ Keep master files in GoogleDocs (such as):
 For every new unit of feedback, create a GitHub issue under the appropriate repository daily. Include the following as applicable after you enter a title (using Ideas DB content as an example).
 
 TITLE
+
 --
 
 Comment 1: 
@@ -24,6 +25,7 @@ Comment 1:
 * DESCRIPTION
 
 * no. comments / name of poster / date posted
+
 --
 
 * CUSTOMER who made suggestion
