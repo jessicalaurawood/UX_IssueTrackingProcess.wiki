@@ -17,14 +17,19 @@ Comment 1:
 * POINTS (from within Av4SF if applicable, to capture freshest votes)
 
 * (grab Title from Av4SF if applicable)
+
 * STATUS (force onto own line if pasted from Av4SF)
+
 * DESCRIPTION
+
 * no. comments / name of poster / date posted
 
 * CUSTOMER who made suggestion
+
 * CUSTOMER IMPACT
 
 * MERGED IDEAS (if any)*
+
 * *each with Av4SF link copied from browser and all related comments pasted below each one. 
 
 Comment 2:
