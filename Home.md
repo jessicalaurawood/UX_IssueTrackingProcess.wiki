@@ -40,4 +40,4 @@ Comment 2:
 
 * Copy/paste ALL COMMENTS from "master idea"/main issue, after this line if Av4SF: "Comments on Master Idea:"
 
-* Include any images at your discretion; may be easiest to just view via link to salesforce, for those who have access.
+* Include any images at your discretion; may be easiest to view these via salesforce link, for those who have access.
