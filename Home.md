@@ -34,6 +34,6 @@ Comment 1:
 
 Comment 2:
 
-* Copy/paste ALL COMMENTS under the original issue, after this line: "Comments on Master Idea:"
+* Copy/paste ALL COMMENTS from "master idea"/main issue, after this line if Av4SF: "Comments on Master Idea:"
 
 * Include any images at your discretion; may be easiest to just view via link to salesforce, for those who have access.
