@@ -37,6 +37,7 @@ copy/pasted from master idea in one grab, for Av4SF feedback -OR- body of email,
 * CUSTOMER who made suggestion
 
 * CUSTOMER IMPACT
+
 --
 * MERGED IDEAS (if any), each with Av4SF link copied from browser and all related comments pasted below each one.
 
