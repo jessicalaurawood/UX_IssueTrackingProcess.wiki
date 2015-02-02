@@ -16,7 +16,7 @@ TITLE
 
 Comment 1: 
 
-* FEEDBACK SOURCE [LINK to Av4SF idea (paste manually from browser) if applicable]
+* FEEDBACK SOURCE [URL of Av4SF idea (paste manually from browser) if applicable]
 
 --
 
