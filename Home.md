@@ -16,17 +16,19 @@ TITLE
 
 Comment 1: 
 
-* SOURCE [LINK to Av4SF (paste manually from browser)]
+* SOURCE [LINK to Av4SF idea (paste manually from browser) if applicable]
 
 --
 
 Comment 2:
 
-* POINTS (copied from Av4SF if applicable, to capture freshest votes)
+copy/pasted from master idea in one grab, for Av4SF feedback -OR- body of email, etc. for other feedback sources
 
-* Copy/paste if applicable, Title from Av4SF
+* POINTS
 
-* STATUS (force onto own line if pasted from Av4SF)
+* Title from Av4SF (repeating issue is fine)
+
+* STATUS (try to assign one in Av4SF if original poster did not specify; researching release status in app as needed)
 
 * DESCRIPTION
 
@@ -36,14 +38,14 @@ Comment 2:
 
 * CUSTOMER IMPACT
 
-* MERGED IDEAS (if any), each with Av4SF link copied from browser and all related comments pasted below each one. 
+--
 
-* Copy/paste ALL COMMENTS from "master idea"/main issue, after this line if Av4SF: "Comments on Master Idea:"
+* MERGED IDEAS (if any), each with Av4SF link copied from browser and all related comments pasted below each one.
 
-* Include any images (via r-click/copy URL on salesforce image) at your discretion; may be easiest to view these via salesforce link, for those who have access.
+* Include any images from description, merged ideas, or comments (via r-click/copy URL for salesforce ideas) at your discretion. If including, paste image URL under relevant content.  
 
 --
 
 Comment 3:
 
-UX notes, as needed
+UX notes, as needed. Follow-up steps, potential design approaches, etc.
