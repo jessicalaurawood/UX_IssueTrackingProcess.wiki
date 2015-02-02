@@ -18,6 +18,10 @@ Comment 1:
 
 * SOURCE [LINK to Av4SF (paste manually from browser)]
 
+--
+
+Comment 2:
+
 * POINTS (copied from Av4SF if applicable, to capture freshest votes)
 
 * Copy/paste if applicable, Title from Av4SF
@@ -28,18 +32,18 @@ Comment 1:
 
 * no. comments / name of poster / date posted
 
---
-
 * CUSTOMER who made suggestion
 
 * CUSTOMER IMPACT
 
 * MERGED IDEAS (if any), each with Av4SF link copied from browser and all related comments pasted below each one. 
 
---
-
-Comment 2:
-
 * Copy/paste ALL COMMENTS from "master idea"/main issue, after this line if Av4SF: "Comments on Master Idea:"
 
-* Include any images at your discretion; may be easiest to view these via salesforce link, for those who have access.
+* Include any images (via r-click/copy URL on salesforce image) at your discretion; may be easiest to view these via salesforce link, for those who have access.
+
+--
+
+Comment 3:
+
+UX notes, as needed
